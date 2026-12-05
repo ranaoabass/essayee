@@ -4,4 +4,4 @@ from salle import Salle
 salle1 = Salle("A101", 30)
 
 # Affichage du résultat
-print(salle1.afficher())
+print(salle1.afficher())#modification
